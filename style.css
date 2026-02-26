@@ -1,0 +1,585 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+nav{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #65778F;
+    color: #023441;
+}
+.left{
+    width: 80%;
+    gap: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 30px;
+}
+.right{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: 30px;
+}
+main{
+    min-height: 200vh;
+    width: 100%;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+.l{
+    width: 60%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 10%;
+    gap: 20px;
+}
+.l h1{
+    font-size: 100px;
+    color: #023441;
+}
+.l h1 span{
+    color: #65778F;
+}
+.l p{
+    font-size: 28px;
+    color: gray;
+}
+.insight{
+    display: flex;
+    gap: 120px;
+}
+.in{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.in h2{
+    font-size: 85px;
+    color: #65778F;
+}
+.in p{
+    font-size: 25px;
+}
+.r{
+    width: 40%;
+}
+.box{
+    height: 70%;
+    width: 60%;
+    border-radius: 190px;
+    border: 20px solid white;
+    box-shadow: 10px 10px 20px black;
+    margin: 20%;
+    overflow: visible;
+    position: relative;
+}
+.box video{
+    height: 100%;
+    width: 100%;
+    border-radius: 170px;
+    object-fit: cover;
+}
+.overlay{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.box1{
+    position: absolute;
+    bottom: -25px;
+    left: -55px;
+    width: 150px;
+    height: 150px;
+    border-radius: 80px;
+    color: white;
+    background-color: #023441;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+    font-size: 30px;
+}
+.service{
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.box-container{
+    display: flex;
+    height: 70%;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+.box2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #65778F;
+    transition: all ease 0.2s;
+    gap: 20px;
+    color: white;
+}
+.box2:hover{
+    height: 120%;
+    width: 110%;
+    border-radius: 20px;
+    background-color: #023441;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+.box2 i{
+    font-size: 45px;
+}
+.box2 p{
+    font-size: 25px;
+    text-align: center;
+}
+.box2 h1{
+    font-size: 45px;
+}
+.about{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-container1{
+    background-color: aliceblue;
+    height: 80%;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+.box3{
+    overflow: hidden;
+    height: 100%;
+    width: 30%;
+    transition: all ease 0.2s;
+}
+.up{
+    height: 50%;
+    width: 100%;
+}
+.down{
+    height: 50%;
+    width: 100%;
+}
+.box3 video{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+.box3 img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+.box4{
+    height: 100%;
+    width: 35%;
+    padding: 5%;
+    display: flex;
+    color: white;
+    background-color: #65778F;
+    flex-direction: column;
+    gap: 30px;
+    transition: all ease 0.2s;
+}
+.box4 h1{
+    font-size: 70px;
+}
+.box4 p{
+    font-size: 20px;
+}
+.box4 button{
+    width: 35%;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    background-color: #023441;
+    color: white;
+    font-size: 20px;
+}
+.box5{
+    height: 100%;
+    width: 35%;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #023441;
+    transition: all ease 0.2s;
+}
+.box5 h1{
+    font-size: 60px;
+}
+.box5 p{
+    font-size: 20px;
+}
+.box3:hover{
+    height: 110%;
+    /* width: 40%; */
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+.box4:hover{
+    height: 110%;
+    border-radius: 20px;
+    /* width: 40%; */
+    background-color: #65778F;
+    color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+.box5:hover{
+    height: 110%;
+    /* width: 43%; */
+    border-radius: 20px;
+    background-color: aliceblue;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+}
+.logo-box{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.logo-box h1{
+    font-size: 30px;
+}
+.logo-box i{
+    font-size: 30px;
+    background-color: #023441;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+}
+.p-box{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.partner{
+    height: 30vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding-left: 5%;
+}
+.content{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+}
+.content h1{
+    font-size: 40px;
+    color: #023441;
+}
+.content p{
+    font-size: 20px;
+    color: gray;
+}
+.bo{
+    height: 100%;
+    width: calc(70%/3);
+}
+.bo img{
+    height: 100%;
+    width: 80%;
+    object-fit: cover;
+}
+.provide{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+}
+.up1{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lt{
+    height: 100%;
+    width: 50%;
+    font-size: 30px;
+    color: #023441;
+    display: flex;
+}
+.lt h1{
+    margin-top: -12px;
+}
+.rt{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    font-size: 25px;
+    gap: 40px;
+    color: gray;
+}
+.rt button{
+    border: none;
+    background-color: transparent;
+    font-size: 22px;
+    color: #023441;
+}
+.down1{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.b{
+    height: 100%;
+    width: calc(100%/3);
+    display: flex;
+    border-radius: 180px;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: all ease 0.3s;
+}
+.b i{
+    font-size: 50px;
+    color: #65778F;
+}
+.b h2{
+    font-size: 35px;
+    color: #023441;
+}
+.b p{
+    font-size: 21px;
+    text-align: center;
+    color: #65778F;
+}
+.b button{
+    font-size: 25px;
+    padding: 10px;
+    background-color: #65778F;
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+.b:hover {
+    height: 100%;
+    width: calc(100%/3);
+    border-radius: 180px;
+    background-color: #65778F;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+.b:hover p{
+    color: white;
+}
+.b:hover h2{
+    color: white;
+}
+.b:hover i{
+    color: white;
+}
+.b:hover button{
+    color: white;
+    background-color: #023441;
+}
+.monitor{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+}
+.monitor img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.overlay-txt{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 5%;
+    top: 0;
+    z-index: 999;
+    background-color: #65778fe2;
+}
+.first{
+    height: 100%;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    color: white;
+}
+.first h1{
+    font-size: 60px;
+}
+.first p{
+    font-size: 25px;
+}
+.first button{
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #023441;
+    color: white;
+}
+.second{
+    height: 130%;
+    width: 30%;
+}
+.second img{
+    margin-bottom: -100px;
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    bottom: 0;
+}
+.third{
+    height: 100%;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    justify-content: center;
+}
+.third h2{
+    font-size: 40px;
+    color: white;
+}
+.third input{
+    font-size: 40px;
+    width: 100%;
+    padding: 10px;
+    border:2px solid white;
+    background-color: transparent;
+    border-radius: 10px;
+}
+.third input::placeholder{
+    color: whitesmoke;
+    font-size: 20px;
+}
+.third select{
+    font-size: 40px;
+    padding: 10px;
+    width: 100%;
+    border:2px solid white;
+    color: whitesmoke;
+    background-color: transparent;
+    border-radius: 10px;
+}
+.third option{
+    font-size: 20px;
+}
+.hii{
+    height: 30%;
+}
+.third button{
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #023441;
+    color: white;
+}
+.work{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.content h1{
+    font-size: 80px;
+}
+.content p{
+    font-size: 30px;
+    text-align: center;
+}
+.div-container{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 5%;
+    background-color: red;
+}
+.div{
+    height: 110%;
+    width: 40%;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.div-2{
+    height: 60%;
+    width: 10%;
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 120px;
+}
